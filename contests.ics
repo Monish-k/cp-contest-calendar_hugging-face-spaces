@@ -7,6 +7,12 @@ SUMMARY:Educational Codeforces Round 197 (Rated for Div. 2)
 DESCRIPTION:https://codeforces.com/contest/2293
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20261213T133500
+DTEND;TZID=Asia/Kolkata:20261213T153500
+SUMMARY:2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)
+DESCRIPTION:https://codeforces.com/contest/2296
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;TZID=Asia/Kolkata:20261211T200500
 DTEND;TZID=Asia/Kolkata:20261211T220500
 SUMMARY:Codeforces Round (Div. 3)
